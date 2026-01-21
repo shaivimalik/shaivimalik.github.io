@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://drive.google.com/file/d/1nFgKBUR9FC9bHB4wHI4uFMIzCnez954N/view?usp=sharing'>cv</a> · <a href='mailto:your.email@example.com'>email</a>
+subtitle: <a href='https://drive.google.com/file/d/1d_SiqZsrmRjx5Tgprw1n7EK7X_FCiLj2/view?usp=sharing'>cv</a> · <a href='mailto:shaivimalik27@gmail.com'>email</a>
 
 profile:
   align: right
@@ -24,4 +24,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello, I’m Shaivi Malik, a final-year Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning. I enjoy learning new concepts and love rigorous lectures.
+Hello, I’m Shaivi Malik, a Computer Science graduate specializing in Artificial Intelligence and Machine Learning. I enjoy learning new concepts and love rigorous lectures.
