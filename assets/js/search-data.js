@@ -42,6 +42,12 @@ ninja.data = [{
           section: "News",},{id: "news-started-working-as-a-research-intern-under-dr-amit-sheth-at-ai-institute-uofsc",
           title: 'Started working as a research intern under Dr. Amit Sheth at AI Institute@UofSC...',
           description: "",
+          section: "News",},{id: "news-presented-at-a-neurips-2026-workshop-in-san-diego",
+          title: 'Presented at a NeurIPS 2026 workshop in San Diego',
+          description: "",
+          section: "News",},{id: "news-first-paper-as-first-author-accepted-at-findings-of-eacl-2026",
+          title: 'First Paper as First Author Accepted at Findings of EACL 2026! 🎉',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
