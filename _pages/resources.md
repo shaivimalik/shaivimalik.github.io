@@ -23,6 +23,10 @@ horizontal: false
 
 - [Understanding Diffusion Models: A Unified Perspective by Calvin Luo](https://arxiv.org/pdf/2208.11970)
 
+#### Gradient Descent:
+
+- [Proof that the gradient points in the direction of steepest ascent](https://sootlasten.github.io/2017/gradient-steepest-ascent/)
+
 ##### Papers:
 
 For me, a good paper is one that is easy to read and understand, while also imparting knowledge or answering a question.
