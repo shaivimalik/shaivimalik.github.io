@@ -52,3 +52,5 @@ For me, a good paper is one that is easy to read and understand, while also impa
 - [Deep Residual Learning for Image Recognition](https://arxiv.org/pdf/1512.03385)
 - [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/pdf/2201.11903)
 - [Can LLMs subtract numbers?](https://arxiv.org/pdf/2511.02795)
+
+_colours: [one](https://arxiv.org/pdf/1509.06461), [two](https://proceedings.neurips.cc/paper/2016/file/5227b6aaf294f5f027273aebf16015f2-Paper.pdf)_, [three](https://arxiv.org/abs/2506.11613)
