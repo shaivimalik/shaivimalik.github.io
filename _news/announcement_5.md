@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-First Paper as First Author Accepted at Findings of EACL 2026! 🎉
+First Paper as First Author introducing the GRAS Benchmark accepted at Findings of EACL 2026! 🎉
